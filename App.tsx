@@ -1,6 +1,7 @@
-import { StyleSheet, Text, View, SafeAreaView, StatusBar } from 'react-native';
+import { StyleSheet, Text, View, StatusBar } from 'react-native';
 import React, { useEffect } from 'react';
-import ShadowGenerator from './ShadowGenerator';
+import ShadowGenerator from './src/ShadowGenerator';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 const App = () => {
   useEffect(() => {
@@ -22,9 +23,6 @@ const App = () => {
         <Text style={styles.headerSubtitle}>Create beautiful shadows for React Native</Text>
       </View>
       <ShadowGenerator />
-      <View style={styles.footer}>
-        <Text style={styles.footerText}>Built with React Native</Text>
-      </View>
     </SafeAreaView>
   );
 };
@@ -64,5 +62,49 @@ const styles = StyleSheet.create({
   footerText: {
     color: '#636E72',
     fontSize: 12,
+  },
+  testContainer: {
+    backgroundColor: '#FFFFFF',
+    margin: 16,
+    borderRadius: 12,
+    padding: 20,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 2,
+  },
+  testTitle: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    color: '#333333',
+    marginBottom: 12,
+    textAlign: 'center',
+  },
+  testBox: {
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginVertical: 12,
+    alignSelf: 'center',
+  },
+  testText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: 'bold',
+    marginBottom: 4,
+    alignItems:'center',
+    textAlign: 'center',
+  },
+  testSubtext: {
+    color: '#FFFFFF',
+    fontSize: 10,
+    opacity: 0.9,
+  },
+  testNote: {
+    fontSize: 12,
+    color: '#666666',
+    textAlign: 'center',
+    marginTop: 8,
+    fontStyle: 'italic',
   },
 });
